@@ -1,4 +1,4 @@
-# 🚛 SIH-Project-2026 — NER Logistics Command Center
+# 🚛 Project-2026 — NER Logistics Command Center
 
 > **Smart India Hackathon 2026** — Hazard-aware fleet routing and operations monitoring for the North-East Indian region.
 
